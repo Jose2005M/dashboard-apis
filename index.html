@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>¡Pokémon & Rick and Morty! 🎮</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&family=Fredoka+One&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+
+  <!-- floating blobs background -->
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+  <div class="blob blob-4"></div>
+  <div class="blob blob-5"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-poke">⚡ Pokémon</span>
+        <span class="logo-sep">✦</span>
+        <span class="logo-rick">🌀 Rick & Morty</span>
+      </div>
+      <p class="logo-sub">¡Tu dashboard favorito! 🎉</p>
+    </div>
+    <div class="header-deco">
+      <span>🌟</span><span>💥</span><span>🎈</span><span>✨</span><span>🚀</span>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+
+    <!-- ══ PANEL POKÉMON ══ -->
+    <section class="panel panel-poke">
+
+      <div class="panel-title-wrap">
+        <div class="panel-emoji">⚡</div>
+        <div>
+          <h2 class="panel-title poke-title">Pokémon</h2>
+          <p class="panel-api">PokéAPI · pokeapi.co</p>
+        </div>
+      </div>
+
+      <div class="stats-row" id="poke-stats"></div>
+
+      <div class="controls">
+        <div class="search-wrap">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="poke-search" placeholder="Buscar Pokémon…"/>
+        </div>
+        <select id="poke-type" class="select-poke">
+          <option value="">🏷️ Todos los tipos</option>
+        </select>
+      </div>
+
+      <div class="cards-grid" id="poke-grid">
+        <div class="loader">
+          <div class="bounce-dots"><span></span><span></span><span></span></div>
+          <p>Cargando Pokémon…</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ PANEL RICK & MORTY ══ -->
+    <section class="panel panel-rick">
+
+      <div class="panel-title-wrap">
+        <div class="panel-emoji rick-emoji">🌀</div>
+        <div>
+          <h2 class="panel-title rick-title">Rick & Morty</h2>
+          <p class="panel-api">R&M API · rickandmortyapi.com</p>
+        </div>
+      </div>
+
+      <div class="stats-row" id="rick-stats"></div>
+
+      <div class="controls">
+        <div class="search-wrap">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="rick-search" placeholder="Buscar personaje…"/>
+        </div>
+        <select id="rick-status" class="select-rick">
+          <option value="">🏷️ Todos</option>
+          <option value="Alive">💚 Vivo</option>
+          <option value="Dead">💀 Muerto</option>
+          <option value="unknown">❓ Desconocido</option>
+        </select>
+      </div>
+
+      <div class="cards-grid" id="rick-grid">
+        <div class="loader">
+          <div class="bounce-dots rick-dots"><span></span><span></span><span></span></div>
+          <p>Cargando personajes…</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- MODAL -->
+  <div class="modal-bg" id="modal" onclick="closeModal(event)">
+    <div class="modal-box" id="modal-content"></div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
